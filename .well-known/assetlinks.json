@@ -1,0 +1,14 @@
+[
+  {
+    "relation": [
+      "delegate_permission/common.handle_all_urls"
+    ],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "com.alroy.pointify.preview",
+      "sha256_cert_fingerprints": [
+        "5E:D9:EC:95:92:FE:C3:00:42:BA:E9:B5:76:12:0D:70:52:B0:AC:DF:48:7F:5D:33:D4:0B:97:83:0F:E4:40:FA"
+      ]
+    }
+  }
+]
